@@ -6,6 +6,7 @@ API endpoint details
 
 	GET	/:companyId/invoices				retrieve list of invoices             
 	GET 	/:companyId/invoices/:invoiceId			retrieve a single invoice
+                           -> Invoices API
 	POST	/:companyId/invoices				create invoice
                            ->Customer Contact API
                            ->Account API
@@ -14,6 +15,7 @@ API endpoint details
                            ->Customer Contact API
                            ->Account API
                            ->Tax code API
+                           -> Invoices API
 	DELETE	/:companyId/invoices/:invoiceId			Delete invoice
 
 /media
