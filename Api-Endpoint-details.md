@@ -17,11 +17,13 @@ API endpoint details
                            ->Tax code API
                            -> Invoices API
 	DELETE	/:companyId/invoices/:invoiceId			Delete invoice
+                           -> Invoices API
+
 
 /media
 
 	GET	/:companyId/customerPayments			retrieve all customer payments records
-	GET	/:companyId/customerPayments/:id		retrieve a customer payment record
+	GET	/:companyId/customerPayments/:id		retrieve a customer payment record                                                                
                             ->Customer Payment API
         POST 	/:companyId/customerPayments			create customer payment record
                             -> Account API
