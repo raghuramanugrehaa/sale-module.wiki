@@ -3,6 +3,7 @@ API endpoint details
 ............................
 
 /sales
+
 	GET	/:companyId/invoices				retrieve list of invoices
 	GET 	/:companyId/invoices/:invoiceId			retrieve a single invoice
 	POST	/:companyId/invoices				create invoice
