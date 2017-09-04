@@ -22,11 +22,13 @@ API endpoint details
 
 	GET	/:companyId/customerPayments			retrieve all customer payments records
 	GET	/:companyId/customerPayments/:id		retrieve a customer payment record
+                            ->Customer Payment API
         POST 	/:companyId/customerPayments			create customer payment record
                             -> Account API
                             -> Customer API
                             -> Invoices API
 	DELETE	/:companyId/customerPayments/:id		delete a customer payment record
+                            ->Customer Payment API
 
 
 /sales/dependencies
