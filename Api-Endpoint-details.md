@@ -4,9 +4,9 @@ API endpoint details
 
 /sales
 
-	GET	/:companyId/invoices				retrieve list of invoices             
-	GET 	/:companyId/invoices/:invoiceId			retrieve a single invoice
-                           -> Invoices API
+retrieve list of invoices GET   /:companyId/invoices                /{cf_uri}/Sale/Invoice/Service
+retrieve a single invoice GET 	/:companyId/invoices/:invoiceId     /{cf_uri}/Sale/Invoice/Service/:invoiceId
+				
 	POST	/:companyId/invoices				create invoice
                            ->Customer Contact API
                            ->Account API
