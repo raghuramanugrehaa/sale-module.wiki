@@ -5,13 +5,13 @@ API endpoint details
 /sales
 
         GET					
-          Get all invoice list          /sales/:companyId/invoices/:InvoiceID    /cf_uri}//Sale/Invoice/Service
+          Get all invoice list          /sales/:companyId/invoices/:InvoiceID    /cf_uri}/Sale/Invoice/Service
 	
         GET					
-          Get a single invoice          /sales/:companyId/invoices               /cf_uri}//Sale/Invoice/Service/:invoiceId
+          Get a single invoice          /sales/:companyId/invoices               /cf_uri}/Sale/Invoice/Service/:invoiceId
 		
 	POST					
-          create invoices               /sales/:companyId/invoices               /cf_uri}//Sale/Invoice/Service
+          create invoices               /sales/:companyId/invoices               /cf_uri}/Sale/Invoice/Service
 
 	PUT			
           Update invoice                /sales/:companyId/invoices/:invoiceId    /{cf_uri}/Sale/Invoice/Service/:invoiceId
